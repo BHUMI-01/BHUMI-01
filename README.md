@@ -38,7 +38,7 @@ Coming soon — I'm working on building and documenting projects in AI/ML, Deep 
 ### 📫 Connect With Me
 
 - GitHub: [@BHUMI-01](https://github.com/BHUMI-01)
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [@bhumika2sharma](https://www.linkedin.com/in/bhumika2sharma)
 
 ---
 
